@@ -6,6 +6,7 @@
  * search tool. Uses Node 18+ native fetch and cheerio for HTML parsing.
  * No credentials are required: a fresh session is obtained automatically.
  */
+import { OFACSlsClient } from "./sls-client.js";
 import type { EntityDetails, ListUpdateInfo, OFACSanctionsClientOptions, SearchParams, SearchResponse } from "./types.js";
 /**
  * SDK client for the OFAC Sanctions List Search tool.
@@ -23,7 +24,14 @@ export declare class OFACSanctionsClient {
     private cookieJar;
     private session;
     private userAgent;
+    private slsClient;
     constructor(options?: OFACSanctionsClientOptions);
+    /**
+     * Client for the official OFAC Sanctions List Service (SLS) REST API
+     * (entities, delta files, publication history, file downloads).
+     * Created lazily on first access and reuses this client's User-Agent.
+     */
+    get sls(): OFACSlsClient;
     private isSessionValid;
     private ensureSession;
     private fetchHomepage;

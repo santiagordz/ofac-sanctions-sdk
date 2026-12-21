@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sanctionsData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ENHANCED_XML https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ENHANCED_XML.xsd" xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ENHANCED_XML">
+  <publicationInfo>
+    <!--Warning: This data file may represent historic sanctions list data and such information is not considered to be an official OFAC sanctions list.
+Data retrieved by this functionality may include all the data that were available on a sanctions list in the timeframe you have selected. Such information
+may include records that have been historically removed from various sanctions lists. The data in this file is meant for research and auditing purposes
+and should not be used for active transaction screening. These data are similar to the historic, archived list data going back to 1994 that OFAC maintains
+on its website here: https://ofac.treasury.gov/specially-designated-nationals-list-sdn-list/archive-of-changes-to-the-sdn-list.
+
+OFAC's official list publications may be found here https://sanctionslist.ofac.treas.gov/Home/SdnList and here https://sanctionslist.ofac.treas.gov/Home/ConsolidatedList.-->
+    <dataAsOf>2026-12-21T10:53:26.1914983-05:00</dataAsOf>
+    <filters />
+  </publicationInfo>
+  <entities></entities>
+</sanctionsData>

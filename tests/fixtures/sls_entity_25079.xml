@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sanctionsData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ENHANCED_XML https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ENHANCED_XML.xsd" xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ENHANCED_XML">
+  <publicationInfo>
+    <!--Warning: This data file may represent historic sanctions list data and such information is not considered to be an official OFAC sanctions list.
+Data retrieved by this functionality may include all the data that were available on a sanctions list in the timeframe you have selected. Such information
+may include records that have been historically removed from various sanctions lists. The data in this file is meant for research and auditing purposes
+and should not be used for active transaction screening. These data are similar to the historic, archived list data going back to 1994 that OFAC maintains
+on its website here: https://ofac.treasury.gov/specially-designated-nationals-list-sdn-list/archive-of-changes-to-the-sdn-list.
+
+OFAC's official list publications may be found here https://sanctionslist.ofac.treas.gov/Home/SdnList and here https://sanctionslist.ofac.treas.gov/Home/ConsolidatedList.-->
+    <dataAsOf>2026-12-21T10:53:19.4538085-05:00</dataAsOf>
+    <filters />
+  </publicationInfo>
+  <entities>
+    <entity id="25079">
+      <generalInfo>
+        <identityId>16783</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList refId="1550" id="25370" datePublished="2018-09-25">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram refId="91705" id="26518">VENEZUELA</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType refId="1705" id="17238">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority refId="91706" id="13382">Executive Order 13692 (Venezuela)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="39567">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="33262">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Cilia Adela</formattedFirstName>
+              <formattedLastName>FLORES DE MADURO</formattedLastName>
+              <formattedFullName>FLORES DE MADURO, Cilia Adela</formattedFullName>
+              <nameParts>
+                <namePart id="65128">
+                  <type refId="1521">First Name</type>
+                  <value>Cilia</value>
+                </namePart>
+                <namePart id="65127">
+                  <type refId="91709">Matronymic</type>
+                  <value>Flores De Maduro</value>
+                </namePart>
+                <namePart id="65129">
+                  <type refId="1522">Middle Name</type>
+                  <value>Adela</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="39568">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="33263">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Cilia</formattedFirstName>
+              <formattedLastName>FLORES</formattedLastName>
+              <formattedFullName>FLORES, Cilia</formattedFullName>
+              <nameParts>
+                <namePart id="65063">
+                  <type refId="1521">First Name</type>
+                  <value>Cilia</value>
+                </namePart>
+                <namePart id="65062">
+                  <type refId="1520">Last Name</type>
+                  <value>Flores</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="38000">
+          <country refId="11216">Venezuela</country>
+          <translations>
+            <translation id="34992">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="50979">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Capital District</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="28335">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>26074</versionId>
+          <value>15 Oct 1956</value>
+          <valueDate id="36965">
+            <fromDateBegin>1956-10-15</fromDateBegin>
+            <fromDateEnd>1956-10-15</fromDateEnd>
+            <toDateBegin>1956-10-15</toDateBegin>
+            <toDateEnd>1956-10-15</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="28336">
+          <type featureTypeId="11">Citizenship Country</type>
+          <versionId>26075</versionId>
+          <value>Venezuela</value>
+          <valueRefId>11216</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="28337">
+          <type featureTypeId="224">Gender</type>
+          <versionId>26076</versionId>
+          <value>Female</value>
+          <valueRefId>91527</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="28338">
+          <type featureTypeId="9">Place of Birth</type>
+          <versionId>26077</versionId>
+          <value>Tinaquillo, Cojedes, Venezuela</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="16163">
+          <type refId="1570">Cedula No.</type>
+          <name nameId="39567" nameTranslationId="33262">FLORES DE MADURO, Cilia Adela</name>
+          <documentNumber>5315632</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11216">Venezuela</issuingCountry>
+        </identityDocument>
+      </identityDocuments>
+    </entity>
+  </entities>
+</sanctionsData>

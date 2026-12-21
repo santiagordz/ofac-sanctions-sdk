@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sanctionsData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ENHANCED_XML https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ENHANCED_XML.xsd" xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ENHANCED_XML">
+  <publicationInfo>
+    <!--Warning: This data file may represent historic sanctions list data and such information is not considered to be an official OFAC sanctions list.
+Data retrieved by this functionality may include all the data that were available on a sanctions list in the timeframe you have selected. Such information
+may include records that have been historically removed from various sanctions lists. The data in this file is meant for research and auditing purposes
+and should not be used for active transaction screening. These data are similar to the historic, archived list data going back to 1994 that OFAC maintains
+on its website here: https://ofac.treasury.gov/specially-designated-nationals-list-sdn-list/archive-of-changes-to-the-sdn-list.
+
+OFAC's official list publications may be found here https://sanctionslist.ofac.treas.gov/Home/SdnList and here https://sanctionslist.ofac.treas.gov/Home/ConsolidatedList.-->
+    <dataAsOf>2026-12-21T10:53:22.5928731-05:00</dataAsOf>
+    <filters />
+  </publicationInfo>
+  <entities>
+    <entity id="26126">
+      <generalInfo>
+        <identityId>17830</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList refId="1550" id="26498" datePublished="2018-11-20">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram refId="91167" id="27706">IFSR</sanctionsProgram>
+        <sanctionsProgram refId="211" id="27707">SDGT</sanctionsProgram>
+        <sanctionsProgram refId="91166" id="27716">IRGC</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType refId="1705" id="18224">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority refId="1828" id="14513">Executive Order 13224 (Terrorism)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="41173">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="34895">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hossein</formattedFirstName>
+              <formattedLastName>YAGHOUBI MIAB</formattedLastName>
+              <formattedFullName>YAGHOUBI MIAB, Hossein</formattedFullName>
+              <nameParts>
+                <namePart id="67507">
+                  <type refId="1520">Last Name</type>
+                  <value>Yaghoubi Miab</value>
+                </namePart>
+                <namePart id="67508">
+                  <type refId="1521">First Name</type>
+                  <value>Hossein</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="41174">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="34896">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hosein</formattedFirstName>
+              <formattedLastName>YAQUBI</formattedLastName>
+              <formattedFullName>YAQUBI, Hosein</formattedFullName>
+              <nameParts>
+                <namePart id="67477">
+                  <type refId="1520">Last Name</type>
+                  <value>Yaqubi</value>
+                </namePart>
+                <namePart id="67478">
+                  <type refId="1521">First Name</type>
+                  <value>Hosein</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="41175">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="34897">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hosein</formattedFirstName>
+              <formattedLastName>YAGHUBI MAYAB</formattedLastName>
+              <formattedFullName>YAGHUBI MAYAB, Hosein</formattedFullName>
+              <nameParts>
+                <namePart id="67483">
+                  <type refId="1520">Last Name</type>
+                  <value>Yaghubi Mayab</value>
+                </namePart>
+                <namePart id="67484">
+                  <type refId="1521">First Name</type>
+                  <value>Hosein</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="41176">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="34898">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hossein</formattedFirstName>
+              <formattedLastName>YAGHOOBI</formattedLastName>
+              <formattedFullName>YAGHOOBI, Hossein</formattedFullName>
+              <nameParts>
+                <namePart id="67509">
+                  <type refId="1520">Last Name</type>
+                  <value>Yaghoobi</value>
+                </namePart>
+                <namePart id="67510">
+                  <type refId="1521">First Name</type>
+                  <value>Hossein</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="41177">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="34899">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hossein</formattedFirstName>
+              <formattedLastName>YAGHOOBI MAYAB</formattedLastName>
+              <formattedFullName>YAGHOOBI MAYAB, Hossein</formattedFullName>
+              <nameParts>
+                <namePart id="67485">
+                  <type refId="1520">Last Name</type>
+                  <value>Yaghoobi Mayab</value>
+                </namePart>
+                <namePart id="67486">
+                  <type refId="1521">First Name</type>
+                  <value>Hossein</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="39592">
+          <country refId="11109">Iran</country>
+          <translations>
+            <translation id="35896">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="30446">
+          <type featureTypeId="224">Gender</type>
+          <versionId>28185</versionId>
+          <value>Male</value>
+          <valueRefId>91526</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="30449">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>28188</versionId>
+          <value>23 Jul 1961</value>
+          <valueDate id="40043">
+            <fromDateBegin>1961-07-23</fromDateBegin>
+            <fromDateEnd>1961-07-23</fromDateEnd>
+            <toDateBegin>1961-07-23</toDateBegin>
+            <toDateEnd>1961-07-23</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="30450">
+          <type featureTypeId="9">Place of Birth</type>
+          <versionId>28189</versionId>
+          <value>Tehran, Iran</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="30452">
+          <type featureTypeId="125">Additional Sanctions Information -</type>
+          <versionId>28191</versionId>
+          <value>Subject to Secondary Sanctions</value>
+          <valueRefId>91473</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="86846">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>84465</versionId>
+          <value>section 1(b) of Executive Order 13224, as amended by Executive Order 13886</value>
+          <valueRefId>92084</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="16807">
+          <type refId="1571">Passport</type>
+          <name nameId="41173" nameTranslationId="34895">YAGHOUBI MIAB, Hossein</name>
+          <documentNumber>G9342868</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11109">Iran</issuingCountry>
+          <issueDate id="40033">
+            <fromDateBegin>2016-03-16</fromDateBegin>
+            <fromDateEnd>2016-03-16</fromDateEnd>
+            <toDateBegin>2016-03-16</toDateBegin>
+            <toDateEnd>2016-03-16</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </issueDate>
+          <expirationDate id="40032">
+            <fromDateBegin>2021-03-16</fromDateBegin>
+            <fromDateEnd>2021-03-16</fromDateEnd>
+            <toDateBegin>2021-03-16</toDateBegin>
+            <toDateEnd>2021-03-16</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </expirationDate>
+          <idFeatures>
+            <idFeature id="63" featureVersionId="28185">Gender: Male</idFeature>
+          </idFeatures>
+        </identityDocument>
+      </identityDocuments>
+      <relationships>
+        <relationship id="7880">
+          <type refId="15002">Acting for or on behalf of</type>
+          <relatedEntity entityId="10465">ISLAMIC REVOLUTIONARY GUARD CORPS (IRGC)-QODS FORCE</relatedEntity>
+        </relationship>
+      </relationships>
+    </entity>
+  </entities>
+</sanctionsData>

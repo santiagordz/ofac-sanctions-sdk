@@ -1,7 +1,7 @@
 {
   "name": "ofac-sanctions-sdk",
-  "version": "0.1.0",
-  "description": "Unofficial, typed TypeScript SDK for the OFAC Sanctions List Search (SDN and Non-SDN lists).",
+  "version": "0.2.0",
+  "description": "Unofficial, typed TypeScript SDK for the OFAC Sanctions List Search and the official OFAC Sanctions List Service (SLS) API.",
   "keywords": [
     "ofac",
     "sanctions",
@@ -52,7 +52,9 @@
     "test": "npm run build && node --test tests/*.test.mjs",
     "test:live": "npm run build && node scripts/live-test.mjs",
     "example": "npm run build && node --experimental-strip-types examples/basic.ts",
-    "prepublishOnly": "npm run clean && npm run typecheck && npm test"
+    "prepublishOnly": "npm run clean && npm run typecheck && npm test",
+    "test:live:sls": "npm run build && node scripts/live-sls-test.mjs",
+    "example:sls": "npm run build && node --experimental-strip-types examples/sls-official-api.ts"
   },
   "dependencies": {
     "cheerio": "^1.0.0"

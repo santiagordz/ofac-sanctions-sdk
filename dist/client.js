@@ -8,6 +8,7 @@
  */
 import * as cheerio from "cheerio";
 import { OFACHTTPError, OFACValidationError } from "./errors.js";
+import { OFACSlsClient } from "./sls-client.js";
 // ─── Internal helpers ─────────────────────────────────────────────────────────
 class CookieJar {
     cookies = new Map();
@@ -147,8 +148,18 @@ export class OFACSanctionsClient {
     cookieJar = new CookieJar();
     session = null;
     userAgent;
+    slsClient = null;
     constructor(options = {}) {
         this.userAgent = options.userAgent ?? process.env.OFAC_USER_AGENT ?? DEFAULT_UA;
+    }
+    /**
+     * Client for the official OFAC Sanctions List Service (SLS) REST API
+     * (entities, delta files, publication history, file downloads).
+     * Created lazily on first access and reuses this client's User-Agent.
+     */
+    get sls() {
+        this.slsClient ??= new OFACSlsClient({ userAgent: this.userAgent });
+        return this.slsClient;
     }
     // ── Session management ──────────────────────────────────────────────────────
     isSessionValid() {
