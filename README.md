@@ -8,7 +8,7 @@
 
 An unofficial, fully typed **TypeScript SDK** for the public [OFAC Sanctions List Search](https://sanctionssearch.ofac.treas.gov/) maintained by the U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC).
 
-Search the SDN and Non-SDN lists by name, type, ID / crypto address, address, country, list and sanctions program, and fetch the full record for any result, with a single dependency ([cheerio](https://cheerio.js.org/)) and Node 18+ built-in `fetch`. Works with **npm, pnpm, yarn and bun**.
+Search the SDN and Non-SDN lists by name, type, ID / crypto address, address, country, list and sanctions program, and fetch the full record for any result, with a single dependency ([cheerio](https://cheerio.js.org/)) and Node 20+ built-in `fetch`. Works with **npm, pnpm, yarn and bun**.
 
 > **Unofficial project.** This SDK is not affiliated with, endorsed by, or supported by OFAC or the U.S. Department of the Treasury. See [Disclaimer](#disclaimer).
 
