@@ -49,7 +49,7 @@
     "build": "tsc -p tsconfig.build.json",
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
     "typecheck": "tsc --noEmit -p tsconfig.json && npm run build && tsc --noEmit -p tsconfig.examples.json",
-    "test": "npm run build && node --test \"tests/**/*.test.mjs\"",
+    "test": "npm run build && node --test tests/*.test.mjs",
     "test:live": "npm run build && node scripts/live-test.mjs",
     "example": "npm run build && node --experimental-strip-types examples/basic.ts",
     "prepublishOnly": "npm run clean && npm run typecheck && npm test"
