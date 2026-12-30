@@ -2,7 +2,7 @@
 
 Unofficial TypeScript client for two public OFAC services: the [Sanctions List Search](https://sanctionssearch.ofac.treas.gov/) web tool (`OFACSanctionsClient`) and the [Sanctions List Service (SLS) REST API](https://sanctionslistservice.ofac.treas.gov) (`OFACSlsClient`). For Node.js developers who need typed search, entity lookups, change tracking, or official list file downloads.
 
-**Status:** published on npm as `ofac-sanctions-sdk` **0.2.0**. Requires **Node.js 20 or newer**. ESM only. One runtime dependency: [cheerio](https://cheerio.js.org/). Not affiliated with OFAC or the U.S. Department of the Treasury.
+**Status:** published on npm as `ofac-sanctions-sdk`. Requires **Node.js 20 or newer**. ESM only. One runtime dependency: [cheerio](https://cheerio.js.org/). Not affiliated with OFAC or the U.S. Department of the Treasury.
 
 ## Installation
 
