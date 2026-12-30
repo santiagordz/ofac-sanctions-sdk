@@ -42,7 +42,7 @@ The compiled `dist/` directory is committed so the package can be installed from
 ## Guidelines
 
 - Keep the runtime dependency footprint minimal (currently only `cheerio`; HTTP uses Node's built-in `fetch`).
-- Keep the public API typed. Update `README.md`, `docs/`, and `CHANGELOG.md` when the public API changes.
+- Keep the public API typed and documented with TSDoc comments. In the same commit, update `README.md`, `docs/`, and `CHANGELOG.md` when the public API changes.
 - Add or update unit tests and fixtures for behavior changes. Fixtures must never contain cookies, session IDs, tokens, or captured HAR files.
 - Never commit `.env` files, HAR captures, or credentials.
 - Follow the [Code of Conduct](./CODE_OF_CONDUCT.md).
@@ -53,8 +53,6 @@ Releases are published through the GitHub Actions workflow in `.github/workflows
 
 - On a published GitHub Release, or via workflow dispatch with an optional npm dist-tag (default `latest`).
 - The job runs `npm publish --provenance --access public` after `npm ci`. The package `prepublishOnly` script runs `clean`, `typecheck`, and `test`.
-
-Do not publish from a developer machine as part of ordinary contributions. Bump the version and changelog in the release change set that the maintainer cuts.
 
 ## Bugs
 

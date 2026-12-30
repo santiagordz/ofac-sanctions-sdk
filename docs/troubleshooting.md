@@ -14,15 +14,21 @@
 
 ## Symptom: SLS HTTP 403
 
-**Cause:** Requests without a User-Agent are rejected by SLS.
+**Cause:** SLS rejects requests that have no User-Agent. This happens when `userAgent` or `OFAC_USER_AGENT` is an empty string, or when a custom `fetch` drops the header.
 
-**Fix:** The client always sends a User-Agent (`ofac-sanctions-sdk` by default, or `OFAC_USER_AGENT` / `options.userAgent`). If you inject a custom `fetch`, do not strip that header.
+**Fix:** Unset the empty value so the default (`ofac-sanctions-sdk`) applies, or set a non-empty one. Keep the header in a custom `fetch`.
 
 ## Symptom: `getEntities({ list: "SDN" })` returns `[]`
 
 **Cause:** `list` must be the full SLS list name (for example `"SDN List"`). Unknown names return HTTP 200 with an empty body; the SDK returns an empty array.
 
 **Fix:** Call `getSanctionsLists()` and pass one of those names.
+
+## Symptom: `getDetails()` returns `layout: "Unknown"` and empty fields
+
+**Cause:** The page has no record for that id. The client does not validate the id or throw in this case.
+
+**Fix:** Pass the `id` of a `SearchMatch`, and check `layout` before you use the result.
 
 ## Symptom: search redirects or intermittent failures
 

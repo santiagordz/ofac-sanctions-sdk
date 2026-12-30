@@ -214,7 +214,7 @@ interface SlsEntity {
 }
 ```
 
-`primaryName` is the `formattedFullName` of the primary translation of the primary name, with fallback to the first available full name. `action` appears on delta file entities (`add` / `remove`); absent usually means modified.
+`primaryName` is the `formattedFullName` of the primary translation of the primary name, with fallback to the first available full name. `action` appears on delta file entities (`add` / `remove`); in a delta file, an absent `action` means the entity was modified.
 
 ## Query and result wrappers
 
@@ -257,7 +257,31 @@ interface SlsChangeDelta {
 type SlsKnownDownloadFilename =
   | "SDN_ENHANCED.ZIP"
   | "SDN_ENHANCED.XML"
-  /* ... 26 more literals matching SLS_DOWNLOAD_FILENAMES ... */
+  | "SDN_ADVANCED.XML"
+  | "SDN_ADVANCED.ZIP"
+  | "SDN.XML.ZIP"
+  | "SDN.XML"
+  | "SDN.CSV"
+  | "ADD.CSV"
+  | "ALT.CSV"
+  | "SDN_COMMENTS.CSV"
+  | "SDN.FF"
+  | "ADD.FF"
+  | "ALT.FF"
+  | "SDN_COMMENTS.FF"
+  | "CONS_ENHANCED.ZIP"
+  | "CONS_ADVANCED.ZIP"
+  | "CONS_ENHANCED.XML"
+  | "CONS_ADVANCED.XML"
+  | "CONSOLIDATED.XML"
+  | "CONSOLIDATED.ZIP"
+  | "CONS_PRIM.CSV"
+  | "CONS_ADD.CSV"
+  | "CONS_ALT.CSV"
+  | "CONS_COMMENTS.CSV"
+  | "CONS_PRIM.FF"
+  | "CONS_ADD.FF"
+  | "CONS_ALT.FF"
   | "CONS_COMMENTS.FF";
 
 type SlsDownloadFilename = SlsKnownDownloadFilename | (string & {});
@@ -285,4 +309,4 @@ interface OFACSlsClientOptions {
 }
 ```
 
-The full literal union for `SlsKnownDownloadFilename` matches [SLS_DOWNLOAD_FILENAMES](./constants.md).
+`SlsKnownDownloadFilename` has the same 28 names as [SLS_DOWNLOAD_FILENAMES](./constants.md#sls_download_filenames).

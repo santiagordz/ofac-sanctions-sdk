@@ -6,7 +6,7 @@ The package exports two clients for two different OFAC public services. They sha
 
 - Service: Sanctions List Search at `https://sanctionssearch.ofac.treas.gov/`
 - Transport: ASP.NET WebForms HTML (GET homepage, POST search, GET Details.aspx)
-- Strength: live screening by name with fuzzy `minScore`, plus form filters (type, ID or crypto address, address, city, state, country, list, programs)
+- Strength: search by name with fuzzy `minScore`, plus form filters (type, ID or crypto address, address, city, state, country, list, programs)
 - Session: cookies and view state cached for eight minutes
 - Parsing: cheerio over HTML panels
 

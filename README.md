@@ -27,18 +27,18 @@ console.log(details.layout, details.lastName, details.firstName);
 Result from a live run against the built package (values can change when OFAC updates the lists):
 
 ```text
-count: 19
-first: 25079 FLORES DE MADURO, Cilia Adela Individual [ 'VENEZUELA' ] 100
-details: Individual FLORES DE MADURO Cilia Adela
+19
+25079 FLORES DE MADURO, Cilia Adela 100
+Individual FLORES DE MADURO Cilia Adela
 ```
 
 ## Concepts and limits
 
-- `OFACSanctionsClient` talks to the HTML search form. It manages an ASP.NET session, validates filters against the form options, and supports fuzzy name search with `minScore` (default `100`). Use it for screening by name, type, ID or crypto address, address fields, country, list, or program.
+- `OFACSanctionsClient` talks to the HTML search form. It manages an ASP.NET session, validates filters against the form options, and supports fuzzy name search with `minScore` (default `100`). Use it to search by name, type, ID or crypto address, address fields, country, list, or program.
 - `OFACSlsClient` talks to the official SLS REST API (JSON and enhanced XML). Use it for structured entities, publication history, delta files, official downloads, and custom list snapshots. It has no name search.
 - Both clients share the same OFAC record IDs. You can search with `OFACSanctionsClient` and then load `client.sls.getEntity(id)`.
 - Search match `score` is `null` when the request has no `name`, because OFAC leaves the score blank.
-- This SDK is unofficial. Search parsing depends on the public HTML. SLS response shapes can change. Results are not a substitute for official compliance screening or legal advice. Verify against OFAC sources. Keep request volume reasonable.
+- This SDK is unofficial. Search parsing depends on the public HTML. SLS response shapes can change. Results are not a substitute for official compliance screening or legal advice. Read [Unofficial status and data limits](https://github.com/santiagordz/ofac-sanctions-sdk/blob/main/docs/concepts/unofficial-status-and-limits.md), which includes OFAC's own warning about SLS data.
 
 ## Docs
 
@@ -52,4 +52,4 @@ details: Individual FLORES DE MADURO Cilia Adela
 - [Contributing](https://github.com/santiagordz/ofac-sanctions-sdk/blob/main/CONTRIBUTING.md)
 - [Security](https://github.com/santiagordz/ofac-sanctions-sdk/blob/main/SECURITY.md)
 - Issues: [github.com/santiagordz/ofac-sanctions-sdk/issues](https://github.com/santiagordz/ofac-sanctions-sdk/issues)
-- License: [MIT](./LICENSE)
+- License: [MIT](https://github.com/santiagordz/ofac-sanctions-sdk/blob/main/LICENSE)

@@ -7,11 +7,13 @@ Exported from `src/errors.ts`.
 ```ts
 class OFACValidationError extends Error {
   constructor(message: string);
-  name: "OFACValidationError";
 }
 ```
 
-Thrown when a parameter fails client-side validation. No HTTP request is sent for that call (search validation runs after the homepage session fetch when catalogs are needed; SLS validation of ids and dates runs before any SLS request).
+Thrown when a parameter fails client-side validation. `name` is `"OFACValidationError"`.
+
+- `OFACSlsClient` validates before it sends any request.
+- `OFACSanctionsClient.search()` validates after it has a session, because the allowed values come from the homepage. It can send the homepage GET first, but it never sends the search POST.
 
 ### Search client (`OFACSanctionsClient.search`)
 
@@ -32,15 +34,14 @@ Thrown when a parameter fails client-side validation. No HTTP request is sent fo
 class OFACHTTPError extends Error {
   readonly status: number;
   constructor(status: number, message: string);
-  name: "OFACHTTPError";
 }
 ```
 
-Thrown when an HTTP response is unexpected, or (for SLS) when `fetch` itself fails.
+Thrown when an HTTP response is unexpected, or (for SLS) when `fetch` itself fails. `name` is `"OFACHTTPError"`.
 
 | Client | Typical cases | `status` |
 | --- | --- | --- |
-| Search | Homepage or search POST not OK; unexpected redirect | HTTP status from the response |
+| Search | Homepage, search, or details response not OK; unexpected redirect | HTTP status from the response |
 | SLS | Non-OK response; invalid JSON array body; network failure | Response status, or `0` when the network request failed |
 
 ### Example

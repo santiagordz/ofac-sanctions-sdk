@@ -42,6 +42,8 @@ Live output:
 3549158
 ```
 
+OFAC includes a usage warning in this data. See [OFAC's warning about SLS data](../concepts/unofficial-status-and-limits.md#ofacs-warning-about-sls-data).
+
 ## Related
 
 - [downloadFile](../reference/ofac-sls-client.md#downloadfilefilename)

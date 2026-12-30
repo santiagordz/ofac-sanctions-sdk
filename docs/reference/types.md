@@ -52,7 +52,8 @@ interface SearchMatch {
 | --- | --- |
 | `programs` | Split from the semicolon-separated results cell |
 | `score` | Integer 0–100, or `null` when OFAC leaves the cell blank |
-| `detailUrl` | `https://sanctionssearch.ofac.treas.gov/Details.aspx?id={id}` when `id` is found in the link |
+| `detailUrl` | `https://sanctionssearch.ofac.treas.gov/Details.aspx?id={id}` when `id` is found in the link, otherwise an empty string |
+| `id` | Record id from the link, or `0` when the link has none |
 
 ## `SearchResponse`
 
@@ -63,7 +64,7 @@ interface SearchResponse {
 }
 ```
 
-`count` comes from the "Lookup Results: N Found" header. `matches` are the rows parsed from the HTML of that search response. The client does not issue extra requests for additional result pages.
+`count` comes from the "Lookup Results: N Found" header. `matches` holds every row in the HTML of that one search response.
 
 ## `Identification`
 

@@ -1,19 +1,17 @@
-# Require Node.js 20+
+# Require Node.js 20 or newer
 
 ## Status
 
-Accepted (commit `704b06b`, 2026-12-20).
+Accepted in commit `704b06b` (2026-12-20).
 
 ## Context
 
-The package initially mentioned broader Node support. Cheerio's dependency chain (including undici) and CI needs drove a floor of Node 20.
+Version 0.1.0 declared Node.js 18 or newer and ran CI on Node.js 18, 20, and 22. The commit message gives the reason for the change as "cheerio/undici". In the lockfile at that commit, cheerio 1.2.0 and its dependency undici 7.30.5 both declare `node >=20.18.1`.
 
 ## Decision
 
-Set `engines.node` to `>=20` and run CI on Node 20, 22, and 24.
+Set `engines.node` to `>=20` and run CI on Node.js 20, 22, and 24.
 
 ## Consequences
 
-- Installers on Node 18 and older are outside the supported range.
-- Contributors should use Node 20+ locally (`CONTRIBUTING.md`).
-- Source file headers that still say "Node 18+" are stale comments in code; behavior follows `package.json` engines and CI.
+Node.js 18 is no longer in the supported range or in CI.

@@ -63,11 +63,13 @@ GETs `Details.aspx?id=...` after ensuring a session. String ids are passed throu
 
 **Returns:** `Promise<EntityDetails>` for the four layouts Individual, Entity, Vessel, and Aircraft (see [EntityDetails](./types.md#entitydetails)).
 
-**Throws:** `OFACHTTPError` when the HTTP response is not OK.
+The client does not validate `id` and does not throw for an id that has no record. In a live check, `getDetails(999999999)` resolved with `layout: "Unknown"`, empty strings, and empty arrays. Check `layout` before you use the result.
+
+**Throws:** `OFACHTTPError` when the homepage or details response is not OK. Network errors from `fetch` are not wrapped.
 
 ## Catalog helpers
 
-Each method ensures a session, then returns a copy of cached homepage data.
+Each method ensures a session, then returns a copy of cached homepage data. **Throws:** `OFACHTTPError` when the homepage response is not OK. Network errors from `fetch` are not wrapped.
 
 | Method | Signature | Returns |
 | --- | --- | --- |

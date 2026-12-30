@@ -18,7 +18,7 @@ Live output:
 KAVE COFFEE S.A. Entity [ 'CUBA' ]
 ```
 
-Unknown ids return `null` (empty XML body), not an HTTP error.
+For an unknown id, SLS returns XML with no entities and `getEntity()` returns `null`. It does not throw.
 
 ## Filter by list and program
 
@@ -40,6 +40,8 @@ Live output:
 ## Caution
 
 Calling `getEntities()` with no filters downloads every entity (on the order of ~100 MB per the client docs in `src/sls-client.ts`). Prefer `id`, `list`, and/or `program`.
+
+OFAC includes a usage warning in this data. See [OFAC's warning about SLS data](../concepts/unofficial-status-and-limits.md#ofacs-warning-about-sls-data).
 
 ## Related
 

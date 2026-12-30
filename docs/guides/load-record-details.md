@@ -18,12 +18,12 @@ Live output:
 Individual FLORES DE MADURO Cilia Adela [ 'VENEZUELA' ]
 ```
 
-Other layouts from the same live example run:
+The repository example `examples/basic.ts` loads the other layouts. Excerpt from its live output:
 
 ```text
-Details 58359: layout=Entity name=VAST MART SDN BHD
-Details 15049: layout=Vessel name=FOREST
-Details 25512: layout=Aircraft name=EP-CFD
+Details 58359: layout=Entity name=VAST MART SDN BHD programs=IFSR, NPWMD
+Details 15049: layout=Vessel name=FOREST programs=IRAN
+Details 25512: layout=Aircraft name=EP-CFD programs=IRAN
 ```
 
 ## Notes

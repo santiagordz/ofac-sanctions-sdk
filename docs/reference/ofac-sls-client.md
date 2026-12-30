@@ -76,7 +76,7 @@ Same request as `getEntities`, plus `rawXml` and optional `dataAsOf`.
 getEntity(id: number | string): Promise<SlsEntity | null>
 ```
 
-`GET /entities/{id}`. Returns the parsed entity, or `null` when the body is empty / no matching entity.
+`GET /entities/{id}`. Returns the parsed entity, or `null` when the body is empty or contains no entities.
 
 **Throws:** `OFACValidationError` if `id` is not a positive integer; `OFACHTTPError` on HTTP or network failure.
 
