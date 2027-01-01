@@ -44,3 +44,21 @@ test("rejects Infinity and -Infinity for minScore", async () => {
   await assert.rejects(() => client.search({ name: "Maduro", minScore: -Infinity }), OFACValidationError);
   assert.equal(mock.calls.filter((c) => c.method === "POST").length, 0);
 });
+
+test("accepts -0 as a valid minScore boundary and posts 0", async () => {
+  mock = mockFetch({ search: fixture("search_maduro_80.html") });
+  const client = new OFACSanctionsClient();
+  await client.search({ name: "Maduro", minScore: -0 });
+  const post = mock.calls.find((c) => c.method === "POST");
+  assert.equal(post.body.get("ctl00$MainContent$Slider1"), "0");
+});
+
+test("rejects minScore 100.5 before any HTTP call", async () => {
+  mock = mockFetch({ search: fixture("search_maduro_80.html") });
+  const client = new OFACSanctionsClient();
+  await assert.rejects(
+    () => client.search({ name: "Maduro", minScore: 100.5 }),
+    OFACValidationError
+  );
+  assert.equal(mock.calls.length, 0);
+});
