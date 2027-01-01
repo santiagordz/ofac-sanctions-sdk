@@ -1,6 +1,6 @@
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
-import { fixture } from "./helpers.mjs";
+import { fixture } from "../helpers.mjs";
 import {
   OFACSlsClient,
   OFACSanctionsClient,
@@ -8,7 +8,7 @@ import {
   OFACValidationError,
   SLS_BASE_URL,
   SLS_DOWNLOAD_FILENAMES,
-} from "../dist/index.js";
+} from "../../dist/index.js";
 
 const BASE = "https://sanctionslistservice.ofac.treas.gov";
 

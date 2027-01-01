@@ -53,6 +53,20 @@ function normalizeOption(value, validValues, paramName) {
     }
     return match;
 }
+/**
+ * Resolve search minScore: omitted/null → 100; otherwise a finite number in [0, 100].
+ * Rejects NaN, ±Infinity, and non-number values before any search POST.
+ */
+function resolveMinScore(value) {
+    const score = value ?? 100;
+    if (typeof score !== "number" ||
+        !Number.isFinite(score) ||
+        score < 0 ||
+        score > 100) {
+        throw new OFACValidationError("minScore must be between 0 and 100.");
+    }
+    return score;
+}
 /** Extract all label→value pairs from a details panel table. */
 function extractPanelFields($, panelSelector) {
     const fields = {};
@@ -147,6 +161,8 @@ function parseAddresses($) {
 export class OFACSanctionsClient {
     cookieJar = new CookieJar();
     session = null;
+    /** In-flight homepage fetch; concurrent callers share one cookie+viewstate pair. */
+    sessionPromise = null;
     userAgent;
     slsClient = null;
     constructor(options = {}) {
@@ -169,8 +185,14 @@ export class OFACSanctionsClient {
     async ensureSession() {
         if (this.isSessionValid())
             return this.session;
-        await this.fetchHomepage();
-        return this.session;
+        if (!this.sessionPromise) {
+            this.sessionPromise = this.fetchHomepage()
+                .then(() => this.session)
+                .finally(() => {
+                this.sessionPromise = null;
+            });
+        }
+        return this.sessionPromise;
     }
     async fetchHomepage() {
         this.cookieJar.clear();
@@ -185,9 +207,8 @@ export class OFACSanctionsClient {
         if (!resp.ok) {
             throw new OFACHTTPError(resp.status, `Homepage GET failed: HTTP ${resp.status}`);
         }
-        // Collect cookies
+        // Collect cookies (Node fetch Headers exposes getSetCookie())
         const setCookies = [];
-        // Node 18+ fetch Response supports headers.getSetCookie()
         const rawHeaders = resp.headers;
         if (typeof rawHeaders.getSetCookie === "function") {
             setCookies.push(...rawHeaders.getSetCookie());
@@ -254,11 +275,9 @@ export class OFACSanctionsClient {
         return this.doSearch(params, false);
     }
     async doSearch(params, retried) {
+        // Validate minScore at the boundary before any network I/O / POST.
+        const minScore = resolveMinScore(params.minScore);
         const sess = await this.ensureSession();
-        const minScore = params.minScore ?? 100;
-        if (minScore < 0 || minScore > 100) {
-            throw new OFACValidationError("minScore must be between 0 and 100.");
-        }
         // Normalise and validate option fields
         const typVal = params.type
             ? normalizeOption(params.type, sess.types, "type")
@@ -403,22 +422,17 @@ export class OFACSanctionsClient {
         const hasOther = $("#ctl00_MainContent_pnlDetailsOther").length > 0;
         const hasVes = $("#ctl00_MainContent_pnlDetailsVes").length > 0;
         let panelSelector;
-        let layoutHint;
         if (hasVes) {
             panelSelector = "#ctl00_MainContent_pnlDetailsVes";
-            layoutHint = "Vessel";
         }
         else if (hasInd) {
             panelSelector = "#ctl00_MainContent_pnlDetailsInd";
-            layoutHint = "Individual";
         }
         else if (hasOther) {
             panelSelector = "#ctl00_MainContent_pnlDetailsOther";
-            layoutHint = "Other";
         }
         else {
             panelSelector = "";
-            layoutHint = "Unknown";
         }
         // Extract all label→value pairs generically
         const fields = panelSelector
@@ -594,6 +608,7 @@ export class OFACSanctionsClient {
      */
     invalidateSession() {
         this.session = null;
+        this.sessionPromise = null;
         this.cookieJar.clear();
     }
 }
