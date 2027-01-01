@@ -23,6 +23,8 @@ import type { EntityDetails, ListUpdateInfo, OFACSanctionsClientOptions, SearchP
 export declare class OFACSanctionsClient {
     private cookieJar;
     private session;
+    /** In-flight homepage fetch; concurrent callers share one cookie+viewstate pair. */
+    private sessionPromise;
     private userAgent;
     private slsClient;
     constructor(options?: OFACSanctionsClientOptions);

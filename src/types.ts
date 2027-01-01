@@ -41,6 +41,8 @@ export interface SearchParams {
   /**
    * Minimum match score, 0–100. The site's fuzzy-matching confidence threshold.
    * Defaults to 100 (exact / near-exact matches only).
+   * Must be a finite number in [0, 100]; NaN, ±Infinity, and non-numbers throw
+   * OFACValidationError before the search POST.
    */
   minScore?: number;
 }
