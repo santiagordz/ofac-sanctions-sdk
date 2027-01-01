@@ -2,10 +2,10 @@
 /**
  * Optional live integration test for OFACSlsClient against
  * https://sanctionslistservice.ofac.treas.gov. Requires network access.
- * Run with: npm run test:live:sls
+ * Run with: npm run test:live:sls (tests/e2e/live-sls.test.mjs)
  */
 import assert from "node:assert/strict";
-import { OFACSlsClient, OFACSanctionsClient, OFACHTTPError, OFACValidationError } from "../dist/index.js";
+import { OFACSlsClient, OFACSanctionsClient, OFACHTTPError, OFACValidationError } from "../../dist/index.js";
 
 const sls = new OFACSlsClient();
 let failures = 0;

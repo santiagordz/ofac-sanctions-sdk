@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { OFACSlsClient, OFACHTTPError, OFACValidationError } from "../dist/index.js";
-import { fixture } from "./helpers.mjs";
+import { OFACSlsClient, OFACHTTPError, OFACValidationError } from "../../dist/index.js";
+import { fixture } from "../helpers.mjs";
 
 function sls(routes) {
   const calls = [];

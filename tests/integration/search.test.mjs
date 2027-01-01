@@ -1,7 +1,7 @@
 import { test, beforeEach, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { OFACSanctionsClient, OFACValidationError } from "../dist/index.js";
-import { fixture, mockFetch } from "./helpers.mjs";
+import { OFACSanctionsClient, OFACValidationError } from "../../dist/index.js";
+import { fixture, mockFetch } from "../helpers.mjs";
 
 let mock;
 afterEach(() => mock?.restore());
@@ -102,7 +102,7 @@ test("retries once with a fresh session when the search redirects to error.aspx"
 });
 
 test("throws OFACHTTPError on unexpected HTTP failures", async () => {
-  const { OFACHTTPError } = await import("../dist/index.js");
+  const { OFACHTTPError } = await import("../../dist/index.js");
   mock = mockFetch({ searchResponses: [new Response("boom", { status: 500 })] });
   const client = new OFACSanctionsClient();
   await assert.rejects(

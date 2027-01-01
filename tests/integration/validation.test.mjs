@@ -1,7 +1,7 @@
 import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { OFACSanctionsClient, OFACValidationError } from "../dist/index.js";
-import { fixture, mockFetch } from "./helpers.mjs";
+import { OFACSanctionsClient, OFACValidationError } from "../../dist/index.js";
+import { fixture, mockFetch } from "../helpers.mjs";
 
 let mock;
 afterEach(() => mock?.restore());

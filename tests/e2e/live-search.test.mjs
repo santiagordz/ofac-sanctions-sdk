@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
  * Optional live integration test against https://sanctionssearch.ofac.treas.gov/.
- * Requires network access. Run with: npm run test:live
+ * Requires network access. Run with: npm run test:live (tests/e2e/live-search.test.mjs)
  */
 import assert from "node:assert/strict";
-import { OFACSanctionsClient, OFACValidationError } from "../dist/index.js";
+import { OFACSanctionsClient, OFACValidationError } from "../../dist/index.js";
 
 const client = new OFACSanctionsClient();
 let failures = 0;

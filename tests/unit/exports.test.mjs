@@ -7,7 +7,7 @@ import {
   OFACHTTPError,
   SLS_BASE_URL,
   SLS_DOWNLOAD_FILENAMES,
-} from "../dist/index.js";
+} from "../../dist/index.js";
 
 test("public runtime exports match the documented value surface", () => {
   assert.equal(typeof OFACSanctionsClient, "function");
